@@ -40,9 +40,9 @@
     "csv-parse": "^7.0.3",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
-    "viem": "^2.57.19",
+    "viem": "^2.58.10",
     "vitest": "^5.1.0",
-    "wrangler": "^4.161.0"
+    "wrangler": "^4.172.1"
   },
   "overrides": {
     "zod": "4.6.7"
